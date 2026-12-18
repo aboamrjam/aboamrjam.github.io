@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برامج أبو عمرو</title>
+<meta name="description" content="برامج ويندوز صغيرة وخفيفة وسريعة، مجانية لمن يريد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f1e7; --card:#fffdf8; --ink:#2a2622; --muted:#7a7066;
+    --line:#e6dccb; --accent:#b4532a; --accent-ink:#fff; --soft:#f1e6d4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.8;font-size:17px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  header{padding:64px 0 36px;border-bottom:1px solid var(--line)}
+  h1{font-family:"Reem Kufi",serif;font-size:44px;margin:0 0 6px;letter-spacing:0}
+  header p{margin:0;color:var(--muted);font-size:19px}
+  main{padding:40px 0 24px}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:28px;display:grid;grid-template-columns:96px 1fr;gap:24px;align-items:start;
+    box-shadow:0 1px 0 rgba(0,0,0,.03),0 10px 30px -18px rgba(80,50,20,.25)}
+  .icon{width:96px;height:96px;border-radius:22px;background:var(--soft);
+    display:grid;place-items:center;font-family:"Reem Kufi",serif;font-size:40px;color:var(--accent)}
+  .app h2{margin:0;font-family:"Reem Kufi",serif;font-size:28px}
+  .tag{color:var(--muted);margin:2px 0 12px}
+  .app ul{margin:0 0 18px;padding-inline-start:20px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .meta span{background:var(--soft);border-radius:999px;padding:2px 12px;font-size:14px;color:#5b4a3a}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--accent-ink);
+    text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px;font-size:17px}
+  .btn:hover{filter:brightness(1.06)}
+  .btn svg{width:20px;height:20px}
+  .help{margin-top:40px;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:22px 26px}
+  .help h3{margin:0 0 8px;font-size:19px}
+  .help ol{margin:0;padding-inline-start:22px}
+  .help code{background:var(--soft);padding:0 6px;border-radius:6px;font-family:inherit;font-weight:500}
+  footer{color:var(--muted);font-size:14px;padding:30px 0 50px;text-align:center}
+  @media (max-width:560px){
+    h1{font-size:34px}
+    .app{grid-template-columns:1fr;padding:22px}
+    .icon{width:72px;height:72px;font-size:30px;border-radius:18px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>برامج أبو عمرو</h1>
+    <p>برامج ويندوز صغيرة، خفيفة وسريعة. مجانية لمن يريد.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <article class="app" id="waraq">
+    <div class="icon">ورق</div>
+    <div>
+      <h2>ورق</h2>
+      <p class="tag">قارئ ملفات PDF خفيف وسريع</p>
+      <ul>
+        <li>يفتح ملفات PDF بسرعة ومن غير تعقيد.</li>
+        <li>لا يحتاج تثبيت: فكّ الضغط وشغّل الملف مباشرة.</li>
+        <li>صغير الحجم ولا يثقل الجهاز.</li>
+      </ul>
+      <div class="meta">
+        <span>ويندوز 10 و11</span>
+        <span>حوالي 4 ميغا</span>
+        <span>مجاني</span>
+      </div>
+      <a class="btn" href="downloads/Waraq.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        تنزيل ورق
+      </a>
+    </div>
+  </article>
+
+  <section class="help">
+    <h3>طريقة التشغيل</h3>
+    <ol>
+      <li>نزّل الملف المضغوط، واضغط عليه بالزر اليمين واختر <code>Extract All</code> (استخراج الكل).</li>
+      <li>افتح المجلد وشغّل <code>waraq.exe</code>.</li>
+      <li>إذا ظهرت شاشة زرقاء مكتوب فيها <code>Windows protected your PC</code>، اضغط <code>More info</code> ثم <code>Run anyway</code>. هذا طبيعي لأن البرنامج غير موقّع من شركة.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>صُنعت بحب، وتُضاف برامج جديدة تباعاً.</footer>
+</body>
+</html>
